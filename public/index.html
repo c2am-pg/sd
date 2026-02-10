@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Scheduler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📱 College Scheduler</h1>
+
+<form id="classForm">
+  <input placeholder="Course Name" id="course" required>
+  <input placeholder="School / College" id="school" required>
+  <input placeholder="Days (MWF / TR)" id="days">
+  <input placeholder="Time (10:00-11:15)" id="time">
+  <input type="number" placeholder="Credits" id="credits">
+  <input type="email" placeholder="Email" id="email">
+
+  <select id="studentStatus">
+    <option value="">Student Status</option>
+    <option>Full-Time</option>
+    <option>Part-Time</option>
+  </select>
+
+  <select id="workStatus">
+    <option value="">Work Status</option>
+    <option>Working</option>
+    <option>Not Working</option>
+  </select>
+
+  <button>Add Class</button>
+</form>
+
+<div id="list"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
